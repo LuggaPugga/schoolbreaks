@@ -22,7 +22,7 @@
     "@tanstack/react-router-ssr-query": "^1.167.3",
     "@tanstack/react-start": "^1.169.4",
     "@tanstack/react-virtual": "^3.14.24",
-    "@vercel/functions": "^3.10.4",
+    "@vercel/functions": "^4.0.0",
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
     "date-fns": "^4.4.0",
